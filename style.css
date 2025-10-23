@@ -1,0 +1,232 @@
+body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+body::selection{
+    background-color: black;
+    color: white;
+}
+/* start header */
+.carousel-item::before{
+    content:"";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0 0 0 /.7);
+}
+
+.header .text h5 {
+    font-size: 40px;
+}
+.header nav .container .right_section .links {
+    margin-top: -12px;
+}
+.header nav .container .right_section .links i:hover{
+    color: #00C3DA;
+    transform: scale(1.5);
+    transition: transform .8s ease;
+}
+.header .carousel .carousel-inner .carousel-item .carousel-caption h5{
+    font-size: 100px;
+}
+.header .carousel .carousel-inner .carousel-item .carousel-caption {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+}
+.header .carousel .carousel-inner .carousel-item .carousel-caption .buttons .button_1{
+    color: white;
+    background-color: #00C3DA;
+}
+.header .carousel .carousel-inner .carousel-item .carousel-caption .buttons .button_2{
+    color: white;
+    background-color: transparent;
+}
+
+.header .carousel .carousel-inner .carousel-item .carousel-caption .buttons .button_1:hover{
+    transform: translateY(-2%);
+    transition: transform .5s ease;
+    background-color: #0be2f9;
+}
+.header .carousel .carousel-inner .carousel-item .carousel-caption .buttons .button_2:hover{
+    transform: translateY(-2%);
+    transition: transform .5s ease;
+    background-color: white;
+    color: black;
+}
+.header nav .right_section ul a{
+    color: white;
+}
+.header nav{
+    background-color: #012b30;
+}
+.header nav .right_section ul a:hover{
+    color: rgb(14, 197, 204);
+    /* background-color: #00C3DA; */
+}
+
+    /* end header */
+    /* start Who We Are */
+    .Who_We_Are_section  .text h6{
+        width: fit-content;
+    }
+    .Who_We_Are_section .container .text{
+        margin: 110px;
+    }
+    /* end Who We Are */
+    /* start Creative Team */
+    .Creative_Team_section {
+        padding: 110px 0;
+    }
+    .Creative_Team_section .container .title .header h2{
+        font-size: 38px;
+        top: 40%;
+    }
+    .Creative_Team_section .container .title .header h1{
+        font-size: 70px;
+        color: rgb(179, 179, 179);
+    }
+    .Creative_Team_section .container .group_1 .image_1 {
+        position: relative;
+        overflow: hidden;
+    }
+    .Creative_Team_section .container .group_1 .image_1 .overlay {
+        position: absolute;
+        top: 0;
+        bottom: 0px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        background-color: rgb(0 195 218 /.7);
+        transform: translateY(100%);
+        transition: transform .5s ease;
+    }
+    .Creative_Team_section .container .group_1 .image_1:hover .overlay {
+        transform: translateY(0);
+    }
+    /* end Creative Team */
+    /* start What We Do. */
+    .What_We_Do_section{
+        padding: 110px;
+    }
+    .What_We_Do_section .text .part_1 .title {
+        position: relative;
+        z-index: 2;
+    }
+    .What_We_Do_section .text .part_1 .title h2::before{
+        content: "w";
+        width: 80px;
+        height: 100px;
+        position: absolute;
+        font-size: 50px;
+        top: 80%;
+        left: 31%;
+        transform: translate(-50%, -50%);
+        color:rgb(0, 0, 0);
+        z-index: -1;
+        opacity: .1;
+    }
+    .What_We_Do_section .container .text .part_1 .title h2{
+        font-size: 38px;
+        top: 40%;
+    }
+    .What_We_Do_section .container .text .part_1 .title h1{
+        font-size: 70px;
+        color: rgb(179, 179, 179);
+
+    }
+    /* end What We Do. */
+    /* start Cheap Prices */
+    .Cheap_Prices_section{
+        background-color: rgb(120 120 120 /.1);
+        padding: 110px 0;
+    }
+    .Cheap_Prices_section .container .header .title h2::before{
+        content: "G";
+        width: 80px;
+        height: 100px;
+        position: absolute;
+        font-size: 50px;
+        top: 80%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color:rgb(0, 0, 0);
+        z-index: -1;
+        opacity: .1;
+    }
+    .Cheap_Prices_section .container .cards .card .text{
+        font-weight: 500;
+        font-size: 55px;
+    }
+    
+    .Cheap_Prices_section .container .cards .card .test_6_1{
+        font-size: 18px;
+        background-color: khaki;
+        position: absolute;
+        top: 15%;
+        left: -1%;
+    }
+    .Cheap_Prices_section .container .cards .card .container{
+        margin: 50px 0 25px;
+        padding: 45px 35px;
+    }
+    .Cheap_Prices_section .container .cards .card .container button:hover{
+        transform: scale(1.1);
+        transition:transform .8s ease ;
+    }
+
+    /* end Cheap Prices */
+    /* start Happy Customers */
+
+    /* end Happy Customers */
+    .start_Happy_Customers{
+        background-color: rgba(210, 210, 210, 0.1);
+        padding: 0 25px;
+    }
+    .start_Happy_Customers .container{
+        background-color: rgba(210, 210, 210, 0.1);
+        margin: 50px 185px;
+    }
+    .start_Happy_Customers .container .carousel .carousel-inner .carousel-item::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: white;
+        z-index: -1;
+    } 
+    .carousel-dark .carousel-indicators{
+    margin-top: 100px;
+}
+/* start last section */
+.last_section .container .part_2 .title h2::before{
+        content: "G";
+        width: 80px;
+        height: 100px;
+        position: absolute;
+        font-size: 75px;
+        top: 25%;
+        left: 25%;
+        transform: translate(-50%, -50%);
+        color:rgb(0, 0, 0);
+        z-index: -1;
+        opacity: .1;
+    }
+    .last_section .container .part_2 .title .text{
+        font-weight: 500;
+        font-size: 55px;
+    }
+    .last_section .container .part_2 .inputs textarea.Message{
+        min-height: 150px;
+        max-height: 300px;
+    }
+
+/* end last section */
